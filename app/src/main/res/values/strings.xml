@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">android_BLE_IOT</string>
+    <string name="connexion_bluethooth">Connexion bluethooth</string>
+</resources>
